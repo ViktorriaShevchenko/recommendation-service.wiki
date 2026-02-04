@@ -2,8 +2,7 @@
 
 Диаграмма находится в корне проекта: use-case-diagram.png
 
-**Роли:**
-
+## Роли:
 * Пользователь:
     * Получает рекомендации через REST API: GET /recommendation/{userId}
     * Взаимодействует с Telegram-ботом через команды /start и /recommend username
